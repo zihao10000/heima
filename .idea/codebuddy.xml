@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CodebuddyPersistentProjectState">
+    <option name="autoFileSelection" value="true" />
+    <option name="includeFilesystem" value="false" />
+    <option name="promptHistory">
+      <list>
+        <option value="你好" />
+        <option value="1" />
+        <option value="122121" />
+        <option value="2121" />
+        <option value="12" />
+      </list>
+    </option>
+    <option name="selectedFilesExpanded" value="false" />
+    <option name="selectedModel" value="codebuddy:CLAUDE_4.6_OPUS_V10" />
+  </component>
+</project>
